@@ -38,7 +38,12 @@ UTN-TP2-PROGRAMACION-IV/
 │   ├── libros.py
 │   ├── socios.py
 │   └── prestamos.py
-├── services/                # Lógica de negocio, validaciones y transacciones
+├── services/                # Lógica de negocio y validaciones (consume repositories)
+│   ├── autores.py
+│   ├── libros.py
+│   ├── socios.py
+│   └── prestamos.py
+├── repositories/            # Acceso a datos, consultas SQLModel y transacciones
 │   ├── autores.py
 │   ├── libros.py
 │   ├── socios.py
